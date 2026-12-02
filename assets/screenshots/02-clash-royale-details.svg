@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#0a0d18"/><rect width="640" height="72" fill="#11172a"/>
+<g font-family="monospace"><text x="24" y="47" font-size="38" fill="#ebf0ff">NEXTOS</text><text x="224" y="39" font-size="20" fill="#5dd2ff" letter-spacing="2">TITAN LOADER</text>
+<path d="M24 91H616" stroke="#2a3953" stroke-width="2"/><text x="28" y="126" font-size="18" fill="#adbed7">CLASH ROYALE</text>
+<text x="40" y="174" font-size="19" fill="#f0f4ff">OFFICIAL ANDROID APP</text><text x="40" y="205" font-size="10" fill="#8cabc9">ONLINE SERVICES REQUIRED</text>
+<path d="M40 232H600" stroke="#2a3953" stroke-width="2"/>
+<text x="40" y="263" font-size="10" fill="#ffbe5f">OFFICIAL ANDROID RUNTIME NOT INSTALLED</text>
+<text x="40" y="289" font-size="10" fill="#ff8282">GAME LAUNCH: DISABLED</text>
+<text x="40" y="325" font-size="10" fill="#8cabc9">NO APK OR GAME DATA WAS MODIFIED</text>
+<rect x="28" y="358" width="584" height="78" fill="#111829" stroke="#2b3b53"/>
+<text x="44" y="382" font-size="10" fill="#cddaf0">A CHECK COMPATIBILITY   B BACK</text><text x="44" y="407" font-size="10" fill="#8ba0be">START DOES NOT BYPASS GAME SECURITY</text>
+<text x="28" y="456" font-size="10" fill="#5d7595">NEXTOS  /  R36S  /  ARMHF</text></g></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" fill="#0a0d18"/><rect width="640" height="72" fill="#11172a"/>
+<g font-family="monospace"><text x="24" y="47" font-size="38" fill="#ebf0ff">NEXTOS</text><text x="224" y="39" font-size="20" fill="#5dd2ff" letter-spacing="2">TITAN LOADER</text>
+<path d="M24 91H616" stroke="#2a3953" stroke-width="2"/><text x="28" y="126" font-size="18" fill="#adbed7">SELECT GAME</text>
+<rect x="28" y="154" width="286" height="180" fill="#161f35" stroke="#41beff" stroke-width="1"/><rect x="326" y="154" width="286" height="180" fill="#161f35" stroke="#31435d"/>
+<rect x="44" y="170" width="52" height="52" fill="#2c5dbe"/><rect x="342" y="170" width="52" height="52" fill="#1968ae"/>
+<text x="59" y="207" font-size="32" fill="#fff">C</text><text x="357" y="207" font-size="32" fill="#fff">B</text>
+<text x="44" y="256" font-size="18" fill="#f5f8ff">CLASH ROYALE</text><text x="342" y="256" font-size="18" fill="#f5f8ff">BRAWL STARS</text>
+<text x="44" y="280" font-size="10" fill="#91a4be">OFFICIAL ONLINE APK</text><text x="342" y="280" font-size="10" fill="#91a4be">OFFICIAL ONLINE APK</text>
+<text x="44" y="306" font-size="10" fill="#ffbe5f">RUNTIME NEEDED</text><text x="342" y="306" font-size="10" fill="#ffbe5f">RUNTIME NEEDED</text>
+<rect x="28" y="358" width="584" height="78" fill="#111829" stroke="#2b3b53"/>
+<text x="44" y="382" font-size="10" fill="#cddaf0">A DETAILS   Y IMPORT   START CHECK</text><text x="44" y="407" font-size="10" fill="#8ba0be">D PAD SELECT   SELECT SETTINGS</text><text x="28" y="456" font-size="10" fill="#5d7595">NEXTOS  /  R36S  /  ARMHF</text></g></svg>
